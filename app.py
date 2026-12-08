@@ -139,5 +139,3 @@ if st.session_state.quiz_data:
 
         st.metric(label="Final Score", value=f"{score} / {len(questions)}")
 ```[cite: 3]
-
-*(Tip: If you don't see the icon inside the code box, you can also click the **Copy response** icon at the very bottom of this message, below the text, to copy everything to your clipboard at once.)*
