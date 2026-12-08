@@ -7,7 +7,7 @@ from groq import Groq
 st.set_page_config(page_title="AI Quiz Generator", page_icon="🧠", layout="centered")
 
 st.title("🧠 AI Quiz Generator")
-st.caption("Powered by Groq & Llama 3.3 (Free Tier)")
+st.caption("Powered by Groq & OpenAI GPT-OSS 120B (Free Tier)")
 
 # Sidebar for API Key & Quiz Settings
 with st.sidebar:
@@ -21,9 +21,9 @@ with st.sidebar:
     model_choice = st.selectbox(
         "Select Free Model",
         options=[
+            "openai/gpt-oss-120b",
             "llama-3.3-70b-versatile",
             "llama-3.1-8b-instant",
-            "openai/gpt-oss-20b",
         ],
         index=0,
     )
@@ -138,3 +138,6 @@ if st.session_state.quiz_data:
                 )
 
         st.metric(label="Final Score", value=f"{score} / {len(questions)}")
+```[cite: 3]
+
+*(Tip: If you don't see the icon inside the code box, you can also click the **Copy response** icon at the very bottom of this message, below the text, to copy everything to your clipboard at once.)*
