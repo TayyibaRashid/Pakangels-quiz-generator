@@ -138,4 +138,3 @@ if st.session_state.quiz_data:
                 )
 
         st.metric(label="Final Score", value=f"{score} / {len(questions)}")
-```[cite: 3]
